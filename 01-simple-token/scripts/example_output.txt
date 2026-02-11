@@ -1,0 +1,60 @@
+========================================
+   SIMPLE TOKEN DEPLOYMENT SCRIPT
+========================================
+
+Deploying contracts with account: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+Account balance: 10000.0 ETH
+
+Deployment Parameters:
+----------------------
+Token Name: Simple Token
+Token Symbol: SMPL
+Initial Supply: 1000000.0 tokens
+Fee Percentage: 2 %
+Fee in Basis Points: 200 bp
+
+Deploying SimpleToken contract...
+SimpleToken deployed successfully!
+Contract Address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+
+Verifying deployment...
+----------------------
+Token Name: Simple Token
+Token Symbol: SMPL
+Total Supply: 1000000.0 tokens
+Deployer Balance: 1000000.0 tokens
+Fee Percentage: 2 %
+Deployer Whitelisted: true
+Contract Owner: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+
+========================================
+   DEPLOYMENT SUMMARY
+========================================
+All checks passed!
+
+Contract Address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Network: hardhat
+Gas Used: Check transaction receipt
+
+Next Steps:
+-----------
+1. Save the contract address: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+2. Verify contract on Etherscan (if on testnet):
+   npx hardhat verify --network <network> 0x5FbDB2315678afecb367f032d93F642f64180aa3 "Simple Token" "SMPL" 1000000000000000000000000 200
+3. Add contract address to your frontend/dapp
+4. Test contract functions on the network
+
+Deployment Info (JSON):
+{
+  "network": "hardhat",
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "tokenName": "Simple Token",
+  "tokenSymbol": "SMPL",
+  "initialSupply": "1000000.0",
+  "feePercent": 200,
+  "deploymentDate": "2026-02-07T15:58:45.815Z",
+  "blockNumber": 1
+}
+
+Deployment completed successfully!
